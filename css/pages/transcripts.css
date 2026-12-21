@@ -91,7 +91,7 @@
 
 /* Semester cards scroll independently inside the fixed-height record area. */
 .semester-scroll {
-  height: 325px;
+  height: 317px;
   overflow: auto;
   padding: 1px 2px 1px 0;
   scroll-behavior: smooth;
