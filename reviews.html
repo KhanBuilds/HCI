@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Course &amp; Faculty Reviews | IMSciences Student Portal</title>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages/reviews.css">
+  </head>
+  <body>
+    <!-- Shared app frame holds the portal navigation and page content. -->
+    <div class="app-frame">
+      <!-- Sidebar navigation is shared by all inner portal pages. -->
+      <aside class="sidebar">
+        <a class="sidebar__brand" href="courses.html"><span class="sidebar__brand-name">IMSciences</span><span class="sidebar__brand-caption">Student Portal</span></a>
+        <p class="sidebar__section-label">MY PORTAL</p>
+        <nav class="sidebar__nav" aria-label="Main navigation">
+          <a class="sidebar__link" href="courses.html"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="12" y="3" width="5" height="5" rx="1"/><rect x="3" y="12" width="5" height="5" rx="1"/><rect x="12" y="12" width="5" height="5" rx="1"/></svg><span>Courses &amp; Faculty</span></a>
+          <a class="sidebar__link sidebar__link--active" href="reviews.html" aria-current="page"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.8 12.2 7l4.7.7-3.4 3.3.8 4.7-4.3-2.2-4.3 2.2.8-4.7L3.1 7.7 7.8 7 10 2.8Z"/></svg><span>Reviews</span></a>
+          <a class="sidebar__link" href="profile.html"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="6.4" r="3.1"/><path d="M3.8 17.2c.4-3.2 2.7-5 6.2-5s5.8 1.8 6.2 5"/></svg><span>Student Profile</span></a>
+          <a class="sidebar__link" href="transcripts.html"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.8h7l3 3v11.4H5z"/><path d="M12 2.8v3.4h3M7.5 9h5M7.5 12h5M7.5 15h3"/></svg><span>Transcripts</span></a>
+        </nav>
+        <div class="sidebar__footer"><p class="sidebar__help-title">Need a hand?</p><p class="sidebar__help-detail">IT Desk · Ext. 104</p><a class="sidebar__sign-out" href="index.html">Sign out</a></div>
+      </aside>
+
+      <!-- Review page displays the sample course and anonymous student feedback. -->
+      <main class="page-content reviews-page">
+        <header class="page-header">
+          <div><h1>Course &amp; Faculty Reviews</h1><p>Student perspectives to help you make informed academic choices.</p></div>
+        </header>
+        <div class="page-toolbar">
+          <a class="button button--light" href="courses.html"><span aria-hidden="true">←</span> Back to courses</a>
+          <span class="page-toolbar__note">Sample ratings and feedback</span>
+        </div>
+
+        <!-- Course identity card introduces the reviewed course and instructor. -->
+        <section class="review-course-card">
+          <span class="badge badge--course-code">CS-312</span>
+          <h2>Design &amp; Analysis of Algorithms</h2>
+          <p>Dr. Muhammad Tariq, Associate Professor <span aria-hidden="true">·</span> 3 credit hours <span aria-hidden="true">·</span> Core</p>
+        </section>
+
+        <!-- Two-column review summary and student feedback layout. -->
+        <div class="reviews-grid">
+          <div class="reviews-grid__summary">
+            <section class="card rating-card">
+              <h2 class="card__title">At a glance</h2>
+              <div class="rating-card__score"><strong>4.5</strong><span>out of 5</span></div>
+              <p class="rating-card__stars" aria-label="4.5 out of 5 stars">★★★★<span>★</span></p>
+              <p class="rating-card__count">Based on 4 student reviews</p>
+              <div class="rating-card__experiences">
+                <p><span>Course experience</span><strong>4.5 / 5</strong></p>
+                <p><span>Faculty experience</span><strong>4.5 / 5</strong></p>
+              </div>
+              <div class="rating-bars" aria-label="Rating distribution">
+                <p><span>5 stars</span><span class="rating-bars__track"><span></span></span><strong>2</strong></p>
+                <p><span>4 stars</span><span class="rating-bars__track"><span></span></span><strong>2</strong></p>
+              </div>
+            </section>
+            <aside class="review-note">
+              <h2>Constructive. Respectful. Helpful.</h2>
+              <p>Reviews focus on the learning experience. Student identities are kept private.</p>
+            </aside>
+          </div>
+
+          <!-- Feedback list uses anonymous review summaries and ratings. -->
+          <section class="card feedback-card">
+            <div class="feedback-card__heading"><h2 class="card__title">Student feedback</h2><p>Course experience and faculty teaching</p></div>
+            <article class="feedback-item">
+              <div class="feedback-item__meta"><span>Course review · Anonymous student</span><strong>5 / 5</strong></div>
+              <h3>Clear structure and useful practice</h3>
+              <p>The weekly problem sets made complex algorithms easier to understand.</p>
+            </article>
+            <article class="feedback-item">
+              <div class="feedback-item__meta"><span>Course review · Anonymous student</span><strong>4 / 5</strong></div>
+              <h3>Challenging in a good way</h3>
+              <p>A demanding course. More worked examples before exams would help.</p>
+            </article>
+            <article class="feedback-item">
+              <div class="feedback-item__meta"><span>Faculty review · Anonymous student</span><strong>5 / 5</strong></div>
+              <h3>Supportive and approachable</h3>
+              <p>Dr. Tariq explains ideas clearly and welcomes questions in class.</p>
+            </article>
+            <article class="feedback-item">
+              <div class="feedback-item__meta"><span>Faculty review · Anonymous student</span><strong>4 / 5</strong></div>
+              <h3>Helpful, detailed feedback</h3>
+              <p>Assignment feedback was useful. A little more revision time would be welcome.</p>
+            </article>
+          </section>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

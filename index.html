@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign In | IMSciences Student Portal</title>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages/login.css">
+  </head>
+  <body class="login-page">
+    <!-- Welcome panel introduces the student portal. -->
+    <main class="login-frame">
+      <section class="login-intro" aria-label="IMSciences Student Portal">
+        <div class="login-intro__brand">
+          <span class="login-intro__name">IMSciences</span>
+          <span class="login-intro__portal">Student Portal</span>
+        </div>
+        <p class="login-intro__eyebrow">YOUR ACADEMIC COMPANION</p>
+        <h1 class="login-intro__headline">Your courses, past papers<br>and faculty in one place.</h1>
+      </section>
+
+      <!-- Sign-in form card contains the institutional login fields. -->
+      <section class="login-panel" aria-labelledby="sign-in-title">
+        <div class="login-card">
+          <div class="login-card__heading">
+            <h2 id="sign-in-title">Sign In</h2>
+            <p>Use your institutional email</p>
+          </div>
+          <form class="login-form" action="courses.html">
+            <label class="form-field" for="email">
+              <span class="form-field__label">Email Address</span>
+              <input id="email" name="email" type="email" placeholder="Student@imsciences.edu.pk" autocomplete="username">
+            </label>
+            <label class="form-field" for="password">
+              <span class="form-field__label">Password</span>
+              <input id="password" name="password" type="password" placeholder="Enter your password" autocomplete="current-password">
+            </label>
+            <a class="login-form__forgot" href="#forgot-password">Forgot password?</a>
+            <a class="button button--primary login-form__submit" href="courses.html">Sign in to Portal</a>
+          </form>
+          <p class="login-card__help" id="forgot-password">Need help? Contact the IT Desk, Ext. 104</p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

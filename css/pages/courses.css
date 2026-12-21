@@ -1,0 +1,63 @@
+/* Courses page stacks the title, six-card grid, resource totals, and promo. */
+.courses-section {
+  margin-top: 7px;
+}
+
+.course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.course-stats {
+  display: grid;
+  min-height: 38px;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  margin-top: 9px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}
+
+.course-stats p {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  gap: 5px;
+}
+
+.course-stats strong {
+  font-size: 9px;
+}
+
+.course-stats span {
+  color: var(--color-muted);
+  font-size: 6px;
+}
+
+.promo-banner {
+  display: flex;
+  min-height: 51px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 9px;
+  padding: 8px 12px;
+  border: 1px solid var(--color-blue-border);
+  border-radius: var(--radius-card);
+  background: var(--color-light-blue);
+}
+
+.promo-banner h2,
+.profile-promo h2 {
+  margin-bottom: 2px;
+  font-size: 8px;
+}
+
+.promo-banner p,
+.profile-promo p {
+  color: var(--color-muted);
+  font-size: 6px;
+}

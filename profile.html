@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Profile | IMSciences Student Portal</title>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages/profile.css">
+  </head>
+  <body>
+    <!-- Shared app frame holds the portal navigation and page content. -->
+    <div class="app-frame">
+      <!-- Sidebar navigation is shared by all inner portal pages. -->
+      <aside class="sidebar">
+        <a class="sidebar__brand" href="courses.html"><span class="sidebar__brand-name">IMSciences</span><span class="sidebar__brand-caption">Student Portal</span></a>
+        <p class="sidebar__section-label">MY PORTAL</p>
+        <nav class="sidebar__nav" aria-label="Main navigation">
+          <a class="sidebar__link" href="courses.html"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="12" y="3" width="5" height="5" rx="1"/><rect x="3" y="12" width="5" height="5" rx="1"/><rect x="12" y="12" width="5" height="5" rx="1"/></svg><span>Courses &amp; Faculty</span></a>
+          <a class="sidebar__link" href="reviews.html"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.8 12.2 7l4.7.7-3.4 3.3.8 4.7-4.3-2.2-4.3 2.2.8-4.7L3.1 7.7 7.8 7 10 2.8Z"/></svg><span>Reviews</span></a>
+          <a class="sidebar__link sidebar__link--active" href="profile.html" aria-current="page"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="6.4" r="3.1"/><path d="M3.8 17.2c.4-3.2 2.7-5 6.2-5s5.8 1.8 6.2 5"/></svg><span>Student Profile</span></a>
+          <a class="sidebar__link" href="transcripts.html"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.8h7l3 3v11.4H5z"/><path d="M12 2.8v3.4h3M7.5 9h5M7.5 12h5M7.5 15h3"/></svg><span>Transcripts</span></a>
+        </nav>
+        <div class="sidebar__footer"><p class="sidebar__help-title">Need a hand?</p><p class="sidebar__help-detail">IT Desk · Ext. 104</p><a class="sidebar__sign-out" href="index.html">Sign out</a></div>
+      </aside>
+
+      <!-- Profile page presents read-only student details and term enrollment. -->
+      <main class="page-content profile-page">
+        <header class="page-header">
+          <div><h1>Student Profile</h1><p>Your personal information and academic overview.</p></div>
+        </header>
+        <div class="page-toolbar">
+          <span class="page-toolbar__note page-toolbar__note--caps">SAMPLE STUDENT RECORD · Read-only preview</span>
+          <div class="page-toolbar__actions"><a class="button button--light" href="transcripts.html">View transcripts <span aria-hidden="true">→</span></a><a class="button button--primary" href="courses.html">Browse courses <span aria-hidden="true">→</span></a></div>
+        </div>
+
+        <!-- Profile summary and support note occupy the narrow information column. -->
+        <div class="profile-grid">
+          <div class="profile-grid__identity">
+            <section class="card identity-card">
+              <div class="identity-card__heading"><div><h2>Amina Khan</h2><p>Undergraduate student</p></div><span class="badge badge--enrolled">Currently enrolled</span></div>
+              <dl class="profile-details">
+                <div><dt>Registration number</dt><dd>BSCS-2023-042</dd></div>
+                <div><dt>Institutional email</dt><dd>Student@imsciences.edu.pk</dd></div>
+                <div><dt>Department</dt><dd>Computer Science</dd></div>
+                <div><dt>Institution</dt><dd>IMSciences</dd></div>
+              </dl>
+            </section>
+            <aside class="profile-help">
+              <h2>Need to update your details?</h2>
+              <p>Contact the IT Desk for account assistance or corrections to your student record.</p>
+              <strong>IT Desk · Ext. 104</strong>
+            </aside>
+          </div>
+
+          <!-- Academic overview and enrolled courses occupy the wide column. -->
+          <div class="profile-grid__academic">
+            <section class="card academic-card">
+              <h2 class="card__title">Academic overview</h2>
+              <dl class="academic-details">
+                <div><dt>Degree program</dt><dd>BS Computer Science</dd></div>
+                <div><dt>Current semester</dt><dd>Semester 6</dd></div>
+                <div><dt>Credit load</dt><dd>18 credit hours</dd></div>
+              </dl>
+            </section>
+            <section class="card enrollment-card">
+              <div class="enrollment-card__heading"><h2 class="card__title">Current enrollment</h2><span>6 courses</span></div>
+              <ul class="enrollment-list">
+                <li><strong>CS-312</strong><span>Design &amp; Analysis of Algorithms</span><small>3 Cr. Hrs</small></li>
+                <li><strong>CS-324</strong><span>Artificial Intelligence</span><small>3 Cr. Hrs</small></li>
+                <li><strong>CS-330</strong><span>Database Management Systems</span><small>3 Cr. Hrs</small></li>
+                <li><strong>CS-345</strong><span>Mobile Application Development</span><small>3 Cr. Hrs</small></li>
+                <li><strong>CS-355</strong><span>Computer Networks</span><small>3 Cr. Hrs</small></li>
+                <li><strong>ENG-301</strong><span>Technical &amp; Business Writing</span><small>3 Cr. Hrs</small></li>
+              </ul>
+            </section>
+          </div>
+        </div>
+
+        <!-- Reviews banner links to the student feedback page. -->
+        <section class="profile-promo">
+          <div><h2>Explore course and faculty feedback</h2><p>See what fellow students have to say.</p></div>
+          <a class="button button--primary" href="reviews.html">View reviews <span aria-hidden="true">→</span></a>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,156 @@
+/* Reviews page lays out course context above the summary and feedback columns. */
+.review-course-card {
+  padding: 10px 12px;
+}
+
+.review-course-card h2 {
+  margin: 4px 0 2px;
+  font-size: 11px;
+}
+
+.review-course-card p {
+  color: var(--color-muted);
+  font-size: 6px;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: 208px minmax(0, 1fr);
+  gap: 10px;
+  margin-top: 9px;
+  align-items: start;
+}
+
+.reviews-grid__summary {
+  display: grid;
+  gap: 8px;
+}
+
+.rating-card {
+  padding: 11px;
+}
+
+.rating-card__score {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin-top: 7px;
+}
+
+.rating-card__score strong {
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
+
+.rating-card__score span,
+.rating-card__count {
+  color: var(--color-muted);
+  font-size: 6px;
+}
+
+.rating-card__stars {
+  margin-top: 3px;
+  color: var(--color-star);
+  font-size: 11px;
+  letter-spacing: 1px;
+  line-height: 1;
+}
+
+.rating-card__stars span {
+  color: transparent;
+  background: linear-gradient(90deg, var(--color-star) 50%, var(--color-border) 50%);
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+.rating-card__count {
+  margin-top: 4px;
+}
+
+.rating-card__experiences {
+  display: grid;
+  gap: 5px;
+  margin-top: 11px;
+  padding-top: 9px;
+  border-top: 1px solid var(--color-border);
+}
+
+.rating-card__experiences p {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 6px;
+}
+
+.rating-card__experiences p span {
+  color: var(--color-muted);
+}
+
+.rating-card__experiences p strong {
+  font-weight: 600;
+}
+
+.review-note {
+  padding: 10px 11px;
+  border: 1px solid var(--color-blue-border);
+  border-radius: var(--radius-card);
+  background: var(--color-light-blue);
+}
+
+.review-note h2 {
+  margin-bottom: 4px;
+  font-size: 8px;
+}
+
+.review-note p {
+  color: var(--color-muted);
+  font-size: 6px;
+}
+
+/* Feedback card separates each anonymous course or faculty review. */
+.feedback-card {
+  padding: 11px 13px 4px;
+}
+
+.feedback-card__heading {
+  padding-bottom: 7px;
+}
+
+.feedback-card__heading p {
+  margin-top: 2px;
+  color: var(--color-muted);
+  font-size: 6px;
+}
+
+.feedback-item {
+  padding: 7px 0 8px;
+  border-top: 1px solid var(--color-border);
+}
+
+.feedback-item__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--color-muted);
+  font-size: 5px;
+}
+
+.feedback-item__meta strong {
+  color: var(--color-text);
+  font-size: 6px;
+  white-space: nowrap;
+}
+
+.feedback-item h3 {
+  margin-top: 3px;
+  font-size: 7px;
+}
+
+.feedback-item > p {
+  margin-top: 2px;
+  color: var(--color-muted);
+  font-size: 6px;
+}

@@ -1,0 +1,175 @@
+/* App frame scales the 844 by 600 design canvas to the requested display size. */
+.app-frame {
+  display: flex;
+  width: 844px;
+  min-height: 600px;
+  margin: 0 auto;
+  overflow: hidden;
+  background: var(--color-page);
+  zoom: var(--zoom);
+}
+
+/* Sidebar provides fixed-width navigation and support details. */
+.sidebar {
+  display: flex;
+  flex: 0 0 142px;
+  flex-direction: column;
+  min-height: 600px;
+  padding: 21px 12px 14px;
+  background: var(--color-surface);
+  border-right: 1px solid var(--color-border);
+}
+
+.sidebar__brand {
+  display: flex;
+  flex-direction: column;
+  margin: 0 6px 26px;
+}
+
+.sidebar__brand-name {
+  color: var(--color-primary);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.25;
+}
+
+.sidebar__brand-caption {
+  color: var(--color-muted);
+  font-size: 8px;
+  font-weight: 500;
+}
+
+.sidebar__section-label {
+  margin: 0 6px 8px;
+  color: var(--color-muted);
+  font-size: 6px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.sidebar__nav {
+  display: grid;
+  gap: 3px;
+}
+
+.sidebar__link {
+  display: flex;
+  min-height: 29px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 8px;
+  border-radius: var(--radius-control);
+  color: var(--color-muted);
+  font-size: 7px;
+  font-weight: 500;
+}
+
+.sidebar__link svg {
+  width: 13px;
+  height: 13px;
+  flex: 0 0 13px;
+}
+
+.sidebar__link--active {
+  background: var(--color-light-blue);
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.sidebar__footer {
+  margin-top: auto;
+  padding: 11px 6px 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.sidebar__help-title {
+  font-size: 7px;
+  font-weight: 600;
+}
+
+.sidebar__help-detail,
+.sidebar__sign-out {
+  display: block;
+  margin-top: 2px;
+  color: var(--color-muted);
+  font-size: 6px;
+}
+
+.sidebar__sign-out {
+  margin-top: 10px;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* Page content aligns headings, actions, and cards within the remaining width. */
+.page-content {
+  width: 702px;
+  min-height: 600px;
+  padding: 21px 23px 15px;
+}
+
+.page-header {
+  display: flex;
+  min-height: 42px;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.page-header h1 {
+  margin-bottom: 4px;
+}
+
+.page-header p {
+  color: var(--color-muted);
+  font-size: 7px;
+}
+
+.page-header__action {
+  flex: 0 0 auto;
+  margin-top: 1px;
+}
+
+.page-toolbar {
+  display: flex;
+  min-height: 28px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 3px 0 8px;
+}
+
+.page-toolbar__note {
+  color: var(--color-muted);
+  font-size: 6px;
+}
+
+.page-toolbar__note--caps {
+  font-size: 5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.page-toolbar__actions {
+  display: flex;
+  gap: 6px;
+}
+
+/* Section heading keeps count notes right-aligned with their section title. */
+.section-heading {
+  display: flex;
+  min-height: 19px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.section-heading h2 {
+  font-size: 9px;
+}
+
+.section-heading > span {
+  color: var(--color-muted);
+  font-size: 6px;
+}
