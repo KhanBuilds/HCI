@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Courses &amp; Faculty | IMSciences Student Portal</title>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages/courses.css">
+  </head>
+  <body>
+    <!-- Shared app frame holds the portal navigation and page content. -->
+    <div class="app-frame">
+      <!-- Sidebar navigation is shared by all inner portal pages. -->
+      <aside class="sidebar">
+        <a class="sidebar__brand" href="courses.html">
+          <span class="sidebar__brand-name">IMSciences</span>
+          <span class="sidebar__brand-caption">Student Portal</span>
+        </a>
+        <p class="sidebar__section-label">MY PORTAL</p>
+        <nav class="sidebar__nav" aria-label="Main navigation">
+          <a class="sidebar__link sidebar__link--active" href="courses.html" aria-current="page">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="12" y="3" width="5" height="5" rx="1"/><rect x="3" y="12" width="5" height="5" rx="1"/><rect x="12" y="12" width="5" height="5" rx="1"/></svg>
+            <span>Courses &amp; Faculty</span>
+          </a>
+          <a class="sidebar__link" href="reviews.html">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.8 12.2 7l4.7.7-3.4 3.3.8 4.7-4.3-2.2-4.3 2.2.8-4.7L3.1 7.7 7.8 7 10 2.8Z"/></svg>
+            <span>Reviews</span>
+          </a>
+          <a class="sidebar__link" href="profile.html">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="6.4" r="3.1"/><path d="M3.8 17.2c.4-3.2 2.7-5 6.2-5s5.8 1.8 6.2 5"/></svg>
+            <span>Student Profile</span>
+          </a>
+          <a class="sidebar__link" href="transcripts.html">
+            <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.8h7l3 3v11.4H5z"/><path d="M12 2.8v3.4h3M7.5 9h5M7.5 12h5M7.5 15h3"/></svg>
+            <span>Transcripts</span>
+          </a>
+        </nav>
+        <div class="sidebar__footer">
+          <p class="sidebar__help-title">Need a hand?</p>
+          <p class="sidebar__help-detail">IT Desk · Ext. 104</p>
+          <a class="sidebar__sign-out" href="index.html">Sign out</a>
+        </div>
+      </aside>
+
+      <!-- Courses page shows the current term's classes and quick links. -->
+      <main class="page-content courses-page">
+        <header class="page-header">
+          <div>
+            <h1>Courses &amp; Faculty</h1>
+            <p>Your courses, learning materials and faculty, all in one place.</p>
+          </div>
+          <a class="button button--light page-header__action" href="profile.html">Student profile <span aria-hidden="true">→</span></a>
+        </header>
+
+        <!-- Enrolled course cards present faculty and learning-material counts. -->
+        <section class="courses-section" aria-labelledby="enrolled-title">
+          <div class="section-heading">
+            <h2 id="enrolled-title">Enrolled courses</h2>
+            <span>6 courses · 18 credit hours</span>
+          </div>
+          <div class="course-grid">
+            <article class="course-card">
+              <div class="course-card__badges"><span class="badge badge--credits">3 Cr. Hrs</span><span class="badge badge--type">Core</span></div>
+              <h3 class="course-card__title">CS-312: Design &amp; Analysis of Algorithms</h3>
+              <p class="course-card__instructor">Dr. Muhammad Tariq, Associate Professor</p>
+              <p class="course-card__materials">24 Lecture Slides <span aria-hidden="true">|</span> 8 Past Papers</p>
+              <a class="button button--outline course-card__action" href="reviews.html">View Course Material</a>
+            </article>
+            <article class="course-card">
+              <div class="course-card__badges"><span class="badge badge--credits">3 Cr. Hrs</span><span class="badge badge--type">Core</span></div>
+              <h3 class="course-card__title">CS-324: Artificial Intelligence</h3>
+              <p class="course-card__instructor">Dr. Ayesha Khan, Assistant Professor</p>
+              <p class="course-card__materials">24 Lecture Slides <span aria-hidden="true">|</span> 8 Past Papers</p>
+              <a class="button button--outline course-card__action" href="reviews.html">View Course Material</a>
+            </article>
+            <article class="course-card">
+              <div class="course-card__badges"><span class="badge badge--credits">3 Cr. Hrs</span><span class="badge badge--type">Core</span></div>
+              <h3 class="course-card__title">CS-330: Database Management Systems</h3>
+              <p class="course-card__instructor">Mr. Ali Hassan, Lecturer</p>
+              <p class="course-card__materials">24 Lecture Slides <span aria-hidden="true">|</span> 8 Past Papers</p>
+              <a class="button button--outline course-card__action" href="reviews.html">View Course Material</a>
+            </article>
+            <article class="course-card">
+              <div class="course-card__badges"><span class="badge badge--credits">3 Cr. Hrs</span><span class="badge badge--type">Elective</span></div>
+              <h3 class="course-card__title">CS-345: Mobile Application Development</h3>
+              <p class="course-card__instructor">Mr. Usman Farooq, Lecturer</p>
+              <p class="course-card__materials">24 Lecture Slides <span aria-hidden="true">|</span> 8 Past Papers</p>
+              <a class="button button--outline course-card__action" href="reviews.html">View Course Material</a>
+            </article>
+            <article class="course-card">
+              <div class="course-card__badges"><span class="badge badge--credits">3 Cr. Hrs</span><span class="badge badge--type">Core</span></div>
+              <h3 class="course-card__title">CS-355: Computer Networks</h3>
+              <p class="course-card__instructor">Dr. Kamran Ahmed, Associate Professor</p>
+              <p class="course-card__materials">24 Lecture Slides <span aria-hidden="true">|</span> 8 Past Papers</p>
+              <a class="button button--outline course-card__action" href="reviews.html">View Course Material</a>
+            </article>
+            <article class="course-card">
+              <div class="course-card__badges"><span class="badge badge--credits">3 Cr. Hrs</span><span class="badge badge--type">Compulsory</span></div>
+              <h3 class="course-card__title">ENG-301: Technical &amp; Business Writing</h3>
+              <p class="course-card__instructor">Ms. Sara Malik, Assistant Professor</p>
+              <p class="course-card__materials">24 Lecture Slides <span aria-hidden="true">|</span> 8 Past Papers</p>
+              <a class="button button--outline course-card__action" href="reviews.html">View Course Material</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- Resource summary strip displays totals for the enrolled courses. -->
+        <section class="course-stats" aria-label="Course resource totals">
+          <p><strong>6</strong><span>Enrolled courses</span></p>
+          <p><strong>144</strong><span>Lecture slides</span></p>
+          <p><strong>48</strong><span>Past papers</span></p>
+        </section>
+
+        <!-- Review banner connects students to peer course and faculty feedback. -->
+        <section class="promo-banner">
+          <div><h2>Learn from your fellow students</h2><p>Explore course and faculty reviews before planning your next semester.</p></div>
+          <a class="button button--primary" href="reviews.html">Explore reviews <span aria-hidden="true">→</span></a>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

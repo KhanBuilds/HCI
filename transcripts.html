@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Transcripts | IMSciences Student Portal</title>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/pages/transcripts.css">
+  </head>
+  <body>
+    <!-- Shared app frame holds the portal navigation and page content. -->
+    <div class="app-frame">
+      <!-- Sidebar navigation is shared by all inner portal pages. -->
+      <aside class="sidebar">
+        <a class="sidebar__brand" href="courses.html"><span class="sidebar__brand-name">IMSciences</span><span class="sidebar__brand-caption">Student Portal</span></a>
+        <p class="sidebar__section-label">MY PORTAL</p>
+        <nav class="sidebar__nav" aria-label="Main navigation">
+          <a class="sidebar__link" href="courses.html"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="3" y="3" width="5" height="5" rx="1"/><rect x="12" y="3" width="5" height="5" rx="1"/><rect x="3" y="12" width="5" height="5" rx="1"/><rect x="12" y="12" width="5" height="5" rx="1"/></svg><span>Courses &amp; Faculty</span></a>
+          <a class="sidebar__link" href="reviews.html"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 2.8 12.2 7l4.7.7-3.4 3.3.8 4.7-4.3-2.2-4.3 2.2.8-4.7L3.1 7.7 7.8 7 10 2.8Z"/></svg><span>Reviews</span></a>
+          <a class="sidebar__link" href="profile.html"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="6.4" r="3.1"/><path d="M3.8 17.2c.4-3.2 2.7-5 6.2-5s5.8 1.8 6.2 5"/></svg><span>Student Profile</span></a>
+          <a class="sidebar__link sidebar__link--active" href="transcripts.html" aria-current="page"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 2.8h7l3 3v11.4H5z"/><path d="M12 2.8v3.4h3M7.5 9h5M7.5 12h5M7.5 15h3"/></svg><span>Transcripts</span></a>
+        </nav>
+        <div class="sidebar__footer"><p class="sidebar__help-title">Need a hand?</p><p class="sidebar__help-detail">IT Desk · Ext. 104</p><a class="sidebar__sign-out" href="index.html">Sign out</a></div>
+      </aside>
+
+      <!-- Transcript page presents academic summaries and semester records. -->
+      <main class="page-content transcripts-page">
+        <header class="page-header">
+          <div><h1>Student Transcripts</h1><p>Your academic record, from your first semester to your current one.</p></div>
+        </header>
+        <div class="page-toolbar">
+          <a class="button button--light" href="profile.html"><span aria-hidden="true">←</span> Student profile</a>
+          <span class="page-toolbar__note page-toolbar__note--caps">SAMPLE STUDENT RECORD · Unofficial transcript preview</span>
+        </div>
+
+        <!-- Summary card provides student identity, GPA, credits, and term count. -->
+        <section class="transcript-summary card">
+          <div class="transcript-summary__student"><h2>Amina Khan</h2><p>BSCS-2023-042 · BS Computer Science</p><span>Current semester: 6 · 18 credit hours enrolled</span></div>
+          <div class="transcript-summary__metric"><strong>3.67 <span>/ 4.00</span></strong><span>Cumulative GPA</span><small>Completed semesters only</small></div>
+          <div class="transcript-summary__metric"><strong>90</strong><span>Credits earned</span><small>18 credits in progress</small></div>
+          <div class="transcript-summary__metric"><strong>5</strong><span>Semesters</span><small>Semester 6 in progress</small></div>
+        </section>
+
+        <!-- Semester heading and anchor tabs provide navigation through records. -->
+        <section class="semester-section" aria-labelledby="semester-records-title">
+          <div class="section-heading"><h2 id="semester-records-title">Semester records</h2><span>Scroll to view all semesters or jump to a term below</span></div>
+          <nav class="semester-tabs" aria-label="Jump to semester">
+            <a href="#semester-1">Semester 1</a><a href="#semester-2">Semester 2</a><a href="#semester-3">Semester 3</a><a href="#semester-4">Semester 4</a><a href="#semester-5">Semester 5</a><a class="semester-tabs__current" href="#semester-6">Semester 6 · Current ↓</a>
+          </nav>
+
+          <!-- Scroll area contains available semester record cards. -->
+          <div class="semester-scroll">
+            <div class="semester-grid">
+              <article class="semester-card card" id="semester-1">
+                <header class="semester-card__header"><div><h3>Semester 1</h3><span>6 courses · 18 earned credits</span></div><span class="badge badge--enrolled">Completed</span></header>
+                <table class="transcript-table"><thead><tr><th>CODE</th><th>COURSE</th><th>CR.</th><th>GRADE</th></tr></thead><tbody>
+                  <tr><td>CS-101</td><td>Introduction to Computing</td><td>3</td><td>A</td></tr>
+                  <tr><td>CS-102</td><td>Programming Fundamentals</td><td>3</td><td>A-</td></tr>
+                  <tr><td>MTH-101</td><td>Calculus &amp; Analytical Geometry</td><td>3</td><td>B+</td></tr>
+                  <tr><td>ENG-101</td><td>English Composition</td><td>3</td><td>A-</td></tr>
+                  <tr><td>HUM-101</td><td>Pakistan Studies</td><td>3</td><td>A</td></tr>
+                  <tr><td>ISL-101</td><td>Islamic Studies</td><td>3</td><td>A</td></tr>
+                </tbody></table>
+                <footer class="semester-card__footer"><strong>Semester GPA 3.78</strong><span>All 18 credits completed</span></footer>
+              </article>
+              <article class="semester-card card" id="semester-2">
+                <header class="semester-card__header"><div><h3>Semester 2</h3><span>6 courses · 18 earned credits</span></div><span class="badge badge--enrolled">Completed</span></header>
+                <table class="transcript-table"><thead><tr><th>CODE</th><th>COURSE</th><th>CR.</th><th>GRADE</th></tr></thead><tbody>
+                  <tr><td>CS-111</td><td>Object-Oriented Programming</td><td>3</td><td>A-</td></tr>
+                  <tr><td>CS-112</td><td>Digital Logic Design</td><td>3</td><td>B+</td></tr>
+                  <tr><td>MTH-102</td><td>Linear Algebra</td><td>3</td><td>A-</td></tr>
+                  <tr><td>MTH-103</td><td>Discrete Mathematics</td><td>3</td><td>B+</td></tr>
+                  <tr><td>ENG-102</td><td>Communication Skills</td><td>3</td><td>A</td></tr>
+                  <tr><td>SOC-101</td><td>Introduction to Sociology</td><td>3</td><td>A-</td></tr>
+                </tbody></table>
+                <footer class="semester-card__footer"><strong>Semester GPA 3.61</strong><span>All 18 credits completed</span></footer>
+              </article>
+              <article class="semester-card card semester-card--todo" id="semester-3">
+                <header class="semester-card__header"><div><h3>Semester 3</h3></div><!-- TODO: Add semester 3 course count, status, GPA, and footer from Figma. --></header>
+                <table class="transcript-table"><thead><tr><th>CODE</th><th>COURSE</th><th>CR.</th><th>GRADE</th></tr></thead><tbody><!-- TODO: Add semester 3 courses and grades from Figma. --><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></tbody></table>
+                <footer class="semester-card__footer"><!-- TODO: Add semester 3 GPA and completion text from Figma. --></footer>
+              </article>
+              <article class="semester-card card semester-card--todo" id="semester-4">
+                <header class="semester-card__header"><div><h3>Semester 4</h3></div><!-- TODO: Add semester 4 course count, status, GPA, and footer from Figma. --></header>
+                <table class="transcript-table"><thead><tr><th>CODE</th><th>COURSE</th><th>CR.</th><th>GRADE</th></tr></thead><tbody><!-- TODO: Add semester 4 courses and grades from Figma. --><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></tbody></table>
+                <footer class="semester-card__footer"><!-- TODO: Add semester 4 GPA and completion text from Figma. --></footer>
+              </article>
+              <article class="semester-card card semester-card--todo" id="semester-5">
+                <header class="semester-card__header"><div><h3>Semester 5</h3></div><!-- TODO: Add semester 5 course count, status, GPA, and footer from Figma. --></header>
+                <table class="transcript-table"><thead><tr><th>CODE</th><th>COURSE</th><th>CR.</th><th>GRADE</th></tr></thead><tbody><!-- TODO: Add semester 5 courses and grades from Figma. --><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></tbody></table>
+                <footer class="semester-card__footer"><!-- TODO: Add semester 5 GPA and completion text from Figma. --></footer>
+              </article>
+              <article class="semester-card card semester-card--todo" id="semester-6">
+                <header class="semester-card__header"><div><h3>Semester 6</h3></div><!-- TODO: Add current semester card text and status from Figma. --></header>
+                <table class="transcript-table"><thead><tr><th>CODE</th><th>COURSE</th><th>CR.</th><th>GRADE</th></tr></thead><tbody><!-- TODO: Add semester 6 courses and grades from Figma. --><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr><tr><td></td><td></td><td></td><td></td></tr></tbody></table>
+                <footer class="semester-card__footer"><!-- TODO: Add semester 6 footer text from Figma. --></footer>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Bottom status bar provides a shortcut to the in-progress semester. -->
+        <footer class="transcript-bottom"><span>All 6 semesters available · Scroll inside the records above</span><a class="button button--light" href="#semester-6">Jump to current semester <span aria-hidden="true">↓</span></a></footer>
+      </main>
+    </div>
+  </body>
+</html>
