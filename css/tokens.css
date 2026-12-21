@@ -1,0 +1,28 @@
+/* Design tokens define the shared portal palette, spacing, and sizing. */
+:root {
+  --color-primary: #0B5CAD;
+  --color-page: #F5F7FB;
+  --color-surface: #FFFFFF;
+  --color-text: #111827;
+  --color-muted: #4B5563;
+  --color-border: #E2E8F0;
+  --color-light-blue: #EAF3FC;
+  --color-green-bg: #DCFCE7;
+  --color-green-text: #15803D;
+  --color-soft-blue: #F4F8FD;
+  --color-blue-border: #CFE1F4;
+  --color-star: #F4B740;
+  --color-track: #E7EDF5;
+  --shadow-card: 0 2px 8px rgb(15 23 42 / 5%);
+  --shadow-login: 0 18px 48px rgb(7 42 79 / 18%);
+  --radius-card: 8px;
+  --radius-control: 4px;
+  --radius-login: 12px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --zoom: 1.706;
+}

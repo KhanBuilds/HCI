@@ -1,0 +1,121 @@
+/* Login page fills the canvas with the two-column branded entry screen. */
+.login-page {
+  min-height: 600px;
+  background: var(--color-surface);
+}
+
+.login-frame {
+  display: grid;
+  width: 844px;
+  min-height: 600px;
+  grid-template-columns: 1fr 1fr;
+  margin: 0 auto;
+  overflow: hidden;
+  zoom: var(--zoom);
+}
+
+/* Intro panel uses the primary brand color and spacious headline treatment. */
+.login-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px 45px;
+  background: var(--color-primary);
+  color: var(--color-surface);
+}
+
+.login-intro__brand {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 52px;
+}
+
+.login-intro__name {
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.2;
+}
+
+.login-intro__portal {
+  font-size: 9px;
+  font-weight: 500;
+  opacity: 0.88;
+}
+
+.login-intro__eyebrow {
+  margin-bottom: 11px;
+  font-size: 6px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  opacity: 0.8;
+}
+
+.login-intro__headline {
+  max-width: 320px;
+  font-size: 23px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  line-height: 1.28;
+}
+
+/* Login panel centers the white card in the second half of the viewport. */
+.login-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: var(--color-page);
+}
+
+.login-card {
+  width: 277px;
+  min-height: 329px;
+  padding: 25px 24px 19px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-login);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-login);
+}
+
+.login-card__heading {
+  margin-bottom: 19px;
+  text-align: center;
+}
+
+.login-card__heading h2 {
+  margin-bottom: 4px;
+  font-size: 15px;
+  letter-spacing: -0.03em;
+}
+
+.login-card__heading p,
+.login-card__help {
+  color: var(--color-muted);
+  font-size: 6px;
+}
+
+.login-form {
+  display: grid;
+  gap: 11px;
+}
+
+.login-form__forgot {
+  justify-self: end;
+  margin-top: -5px;
+  color: var(--color-primary);
+  font-size: 6px;
+  font-weight: 500;
+}
+
+.login-form__submit {
+  width: 100%;
+  min-height: 31px;
+  margin-top: 1px;
+  font-size: 7px;
+}
+
+.login-card__help {
+  margin-top: 16px;
+  text-align: center;
+}
